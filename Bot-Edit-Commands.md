@@ -1,0 +1,9 @@
+- BotActivity
+  - Set activity of bot
+    - Defaults to <code>Listening to /help</code>
+    - If valid Stream URL is sent, make bot Go Live
+- BotAvatar
+  - Set bot's avatar
+  - Reset to default bot's avatar
+- BotNickname
+  - Set bot's nickname
