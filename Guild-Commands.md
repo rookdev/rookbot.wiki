@@ -1,0 +1,4 @@
+- GuildStatus
+  - Status about this guild
+- Roster
+  - List specified roster
