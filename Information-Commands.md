@@ -1,0 +1,8 @@
+- Calc
+  - Calculator
+- Color
+  - Color information
+- Mention
+  - Discord Mention helper
+- Time
+  - Display time in specified timezones
