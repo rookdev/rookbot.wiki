@@ -1,0 +1,6 @@
+- Coinflip
+  - Flip a coin
+- Diceroll
+  - Roll some dice
+- Slap
+  - Nostalgia from the IRC days
