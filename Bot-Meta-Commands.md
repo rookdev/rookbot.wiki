@@ -1,0 +1,10 @@
+- BotGuilds
+  - Print Guilds that bot is present in
+- BotInvite
+  - Print hyperlink to invite bot with
+- BotSrc
+  - Print hyperlink to bot source repository
+- Help
+  - Print help pages for commands
+- Uptime
+  - Print time length that bot has been active for this logged-in session
