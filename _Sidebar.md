@@ -1,2 +1,3 @@
 * [[Home]]
+* [[Branches]]
 * [[Commands]]
