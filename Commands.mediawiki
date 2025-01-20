@@ -1,0 +1,26 @@
+{|
+|-
+| [[Application Commands|Application]] || Manage running the bot
+|-
+| [[Bot Do Commands|Bot Do]] || Commands the bot to do something
+|-
+| [[Bot Edit Commands|Bot Edit]] || Edits properties of the bot
+|-
+| [[Bot Meta Commands|Bot Meta]] || Data about the bot
+|-
+| [[Diagnostics Commands|Diagnostics]] || Discord Communications
+|-
+| [[DoI Commands|DoI]] || DoI-specific
+|-
+| [[Fun Commands|Fun]] || General Fun
+|-
+| [[Guild Commands|Guild]] || Data about the Guild
+|-
+| [[Information Commands|Information]] || Information about various things
+|-
+| [[Miscellaneous Commands|Miscellaneous]] || These didn't quite fit yet
+|-
+| [[Moderation Commands|Moderation]] || Moderator Tools
+|-
+| [[Randomizers Commands|Randomizers]] || Randomizer Tools
+|}
