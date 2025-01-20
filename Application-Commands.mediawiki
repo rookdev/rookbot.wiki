@@ -1,0 +1,23 @@
+Exit
+:Exit bot, call Uptime, run unreadyEvent
+
+Goodbye
+:Run sign-off script, show elapsed time, print to all servers
+
+Hello
+:Run sign-on script, rename bot with prefix, print to all servers
+
+Install
+:Run <code>npm i</code>
+
+Pull
+:Run <code>git pull</code> (from optional <code>branch</code>)
+
+Shutdown
+:Call Goodbye, restart if using <code>pm2</code>
+
+TestSuite
+:Run test function of specified command name
+
+Update
+:Run <code>npm update</code>
