@@ -1,0 +1,32 @@
+- Ban
+  - Ban a user
+- Kick
+  - Kick a user
+- Lock
+  - Lock a channel from new posts
+- Lockdown
+  - Lock all channels from new posts
+- Mute
+  - Apply Mute role to user
+- Purge
+  - Delete a stack of messages in specified channel
+- RoleAdd
+  - Add a role to user
+- RoleProfile
+  - Add/remove a set of roles to/from user
+- RoleRemove
+  - Remove a role from user
+- RR
+  - ReactionRoles; list reaction role posts as specified in definition files; NYI
+- Search
+  - Search botlogs for different logged events; also searches Server Bans
+- Timeout
+  - Timeout a user
+- Unban
+  - Unban a user
+- Unlock
+  - Unlock a channel from being locked
+- Unmute
+  - Remove Mute role from user
+- Warn
+  - Warn a user
