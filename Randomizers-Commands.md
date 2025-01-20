@@ -1,0 +1,6 @@
+- HolyImage
+  - Call a [Holy Image](http://alttp.mymm1.com/holyimage)
+- SeedAnnounce
+  - Announce a seeded game with optional ping of multiplayer role as specified in definition files, linking a game permalink, call SeedMeta
+- SeedMeta
+  - Display metadata about a particular seeded game
